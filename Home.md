@@ -9,6 +9,7 @@
 
 ## 文档参考
 * [代码规范][6]
+* [技术学习指导][7]
 
 ## 部门介绍
 ### 【用户体验部】
@@ -25,3 +26,4 @@
 [4]: https://github.com/scauhci/Doc/wiki/%E5%9F%B9%E8%AE%AD
 [5]: https://github.com/scauhci/Doc/wiki/%E5%A4%96%E5%87%BA%E6%B4%BB%E5%8A%A8
 [6]: https://github.com/scauhci/Doc/wiki/%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83
+[7]: https://github.com/scauhci/Doc/wiki/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%AF%BC
