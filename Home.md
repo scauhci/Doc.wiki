@@ -24,7 +24,7 @@
 [1]: https://github.com/scauhci/Doc/wiki/2013~2014%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F
 [2]: https://github.com/scauhci/Doc/wiki/%E9%A1%B9%E7%9B%AE%E5%8F%91%E5%B8%83
 [3]: https://github.com/scauhci/Doc/wiki/%E6%8B%9B%E7%BA%B3%E6%96%B0%E6%88%90%E5%91%98
-[4]: https://github.com/scauhci/Doc/wiki/%E5%9F%B9%E8%AE%AD
+[4]: https://github.com/scauhci/Doc/wiki/%E5%88%86%E4%BA%AB
 [5]: https://github.com/scauhci/Doc/wiki/%E5%A4%96%E5%87%BA%E6%B4%BB%E5%8A%A8
 [6]: https://github.com/scauhci/Doc/wiki/%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83
 [7]: https://github.com/scauhci/Doc/wiki/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%AF%BC
