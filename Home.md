@@ -22,6 +22,10 @@
 ### 【系统测试部】
 系统测试部主要负责培养 **系统测试** 、 **系统运维** 、 **网络安全** 方面的人才，部门成员主要从事已完成项目的测试，服务器的搭建、部署和维护，主机的配置等。当然系统测试部也是一个需要大量编码的部门，一些实用的工具也是由本部门成员去开发的。这个部门实用性强，技术较底层，技术难度较高，在这里，你们可以学到更多底层、有趣的东西。这个部门可以让你们更加清晰地了解计算机世界。
 
+## 已完成项目
+
+#### 1. 理学基础课教学实验示范重点实验室 [http://web.scau.edu.cn/syjxzx/lixueyuan/views/introduction.html]
+
 [1]: https://github.com/scauhci/Doc/wiki/2013~2014%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F
 [2]: https://github.com/scauhci/Doc/wiki/%E9%A1%B9%E7%9B%AE%E5%8F%91%E5%B8%83
 [3]: https://github.com/scauhci/Doc/wiki/%E6%8B%9B%E7%BA%B3%E6%96%B0%E6%88%90%E5%91%98
