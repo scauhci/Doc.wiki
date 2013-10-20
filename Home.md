@@ -25,6 +25,7 @@
 ## 已完成项目
 
 #### 1. 理学基础课教学实验示范重点实验室 [http://web.scau.edu.cn/syjxzx/lixueyuan/views/introduction.html]
+#### 2. GPDI路线勘测工具 [svn://www.jingkao.net/gpdi-gpsroute]
 
 [1]: https://github.com/scauhci/Doc/wiki/2013~2014%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F
 [2]: https://github.com/scauhci/Doc/wiki/%E9%A1%B9%E7%9B%AE%E5%8F%91%E5%B8%83
