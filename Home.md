@@ -12,6 +12,7 @@
 * [学习资料][7]
 * [面试准备][8]
 * [GitHub教程][9]
+* [新人必读][12]
 
 ## 部门介绍
 ### 用户体验部
@@ -40,3 +41,4 @@
   [9]: https://github.com/winsycwen/How-to-use-GitHub/wiki
   [10]: http://web.scau.edu.cn/syjxzx/lixueyuan/views/introduction.html
   [11]: svn://www.jingkao.net/gpdi-gpsroute
+  [12]: https://github.com/scauhci/Doc/wiki/%E6%96%B0%E4%BA%BA%E5%BF%85%E8%AF%BB
